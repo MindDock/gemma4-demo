@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-multipart
+mlx-vlm
+Pillow
+huggingface_hub

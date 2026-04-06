@@ -1,0 +1,19 @@
+# Node
+node_modules/
+dist/
+.env
+.env.local
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+.venv/
+tmp_image.jpg
+
+# OS
+.DS_Store
